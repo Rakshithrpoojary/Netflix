@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+.scrollbar-hide {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+body {
+  margin: 0;
+}
+
+.black-overlay {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+.black-overlay-viewdetails {
+  background-color: rgba(19, 18, 18, 0.9);
+}
